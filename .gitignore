@@ -5,6 +5,7 @@
 # build files
 /result
 /build/
+/build-upstream/
 /compile_commands.json
 
 # clangd
